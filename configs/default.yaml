@@ -1,0 +1,30 @@
+code_agent:
+  candidate_num: 5
+
+benchmark:
+  repeats: 5
+  timeout_seconds: 20
+  python_bin: python
+
+selection:
+  min_speedup: 1.02
+  max_memory_regression_ratio: 1.10
+  require_correct: true
+  use_p_value: false
+  p_value_alpha: 0.05
+  memory_weight: 0.2
+
+DOVE_API:
+  update_interval: 20
+  edit_budget: 3
+  replay_buffer_size: 80
+  replay_eval_limit: 30
+  recent_trace_limit: 50
+  accept_epsilon: 0.001
+  max_candidate_regression_rate: 0.25
+  max_skill_length_chars: 12000
+  shuffle_stream: false
+  random_seed: 42
+
+outputs:
+  save_every_step: false

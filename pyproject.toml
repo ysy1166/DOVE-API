@@ -1,0 +1,30 @@
+[project]
+name = "DOVE_API"
+version = "0.1.0"
+description = "Online self-evolving performance skill optimization for LLM-generated code"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.2.60",
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.8.0",
+    "pyyaml>=6.0.2",
+    "numpy>=1.24.0",
+    "json-repair>=0.61.0",
+    "tqdm>=4.66.0"
+]
+
+[project.optional-dependencies]
+stats = [
+    "scipy>=1.10.0"
+]
+dev = [
+    "pytest>=8.0.0"
+]
+
+[project.scripts]
+dove-api-online = "DOVE_API.cli_online:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
